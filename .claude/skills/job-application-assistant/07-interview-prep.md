@@ -14,30 +14,7 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 ## Ready-Made STAR Examples
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
-
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
-
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
-
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
-
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+None completed yet. Finish the stubs under "STAR Candidates" at the end of this file first.
 
 ## Common Tough Questions
 
@@ -111,3 +88,45 @@ When the user asks for interview practice:
 5. End with a tough question or curveball
 6. After each answer, give brief feedback: what worked, what to sharpen
 7. Suggest which STAR example would work best for each question
+
+## STAR Candidates (Complete Manually)
+
+### Angular 16 to 21 upgrade
+**Source:** CV - Augmented Systems LLP
+**What happened:** Upgraded a live enterprise SaaS across 5 major versions with standalone components, Signals, new control flow and OnPush.
+**Why it matters:** technical challenge, managing risk in production, modernization
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: change-detection cycles on data-heavy screens cut by 30%
+
+### Reusable React document viewer
+**Source:** CV - Augmented Systems LLP
+**What happened:** Designed and built one viewer for PDF, multi-page TIFF and images, including cross-format printing around cross-origin limits.
+**Why it matters:** problem solving, initiative, building for reuse
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: adopted in 9 feature modules and 11 render sites; 2,000+ duplicated lines removed
+
+### Faster IoT dashboards
+**Source:** CV - Kemsys Technologies
+**What happened:** Sped up the heaviest device-management dashboards with OnPush, trackBy and lazy-loaded modules.
+**Why it matters:** performance, diagnosis, measurable impact
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: initial render time cut by 40%
+
+### From design into frontend engineering
+**Source:** CV - 9Brainz
+**What happened:** Designed and coded production UIs for 8 client products and set design-to-dev handoff standards.
+**Why it matters:** career change, learning, working across design and engineering
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result: design-QA rework rounds reduced from 3 to 1 per feature

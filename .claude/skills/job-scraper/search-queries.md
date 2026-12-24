@@ -13,15 +13,18 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 ## Search Sites
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+- **naukri.com** - large general job board in India
+- **linkedin.com/jobs** - LinkedIn job listings (filter: India / Ahmedabad / Remote); also covered by the community `linkedin-search` CLI once installed
+- **in.indeed.com** - Indeed India
+
+These boards are defaults chosen during setup; the candidate has not named preferred boards or target companies.
 
 Secondary (company career pages via Google):
 - Direct Google searches with `site:` filters for known target companies
 
 ## Query Categories
+
+**Query language for this profile:** English. Tech postings in India are normally written in English, so skip Hindi and Gujarati variants unless the user asks for them.
 
 Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
 
@@ -29,91 +32,98 @@ Each priority has two kinds of block. **Plain terms** blocks are what the portal
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: UI engineering and Angular development
 
-These match your strongest and most desired career direction.
+The two target roles: UI Engineer and Angular Developer.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+UI Engineer
+Angular Developer
+Senior Angular Developer
+Senior UI Developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:naukri.com "Angular Developer" Ahmedabad
+site:naukri.com "UI Engineer" India
+site:naukri.com "Angular Developer" remote
+site:linkedin.com/jobs "Angular Developer" India
+site:linkedin.com/jobs "UI Engineer" India
+site:in.indeed.com "Angular Developer" Ahmedabad
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Domain and specialist frontend work
 
-These match your domain expertise.
+Design systems, modernization and the product domains on the resume.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+design system engineer
+Angular PrimeNG
+Angular healthcare
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "design system" Angular India
+site:naukri.com Angular PrimeNG India
+site:naukri.com Angular healthcare OR SaaS OR IoT India
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: Adjacent frontend roles
 
-Adjacent roles you could pivot into.
+The same underlying work under other titles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Frontend Engineer
+Frontend Developer Angular
+React Developer
+UI UX Developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:naukri.com "Frontend Developer" Angular Ahmedabad
+site:linkedin.com/jobs "Senior Frontend Engineer" Angular India
+site:linkedin.com/jobs "React Developer" India remote
+site:naukri.com "UI UX Developer" Ahmedabad
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Broader frontend net
 
-Wider net for general technical roles.
+Wider net across India and remote.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+TypeScript developer
+Web Developer Angular
+Frontend Lead
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "TypeScript" frontend India remote
+site:naukri.com "Frontend Lead" Angular India
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+The candidate is based in Ahmedabad and ready to relocate, so distance alone does not exclude a job in India:
+- **Ideal:** Ahmedabad and Gandhinagar, or remote within India
+- **Acceptable:** any other Indian city, on-site or hybrid (relocation is fine)
+- **Borderline:** roles outside India, or remote roles limited to another country's residents - flag, since target countries and work authorization abroad are not confirmed
+- **Too far:** none set
 
 ## Language Filter
 

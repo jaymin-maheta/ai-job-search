@@ -1,4 +1,4 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - Jaymin Maheta
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
@@ -67,7 +67,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Jaymin Maheta - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -75,18 +75,19 @@
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
+\name{Jaymin}{Maheta}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
+\address{Ahmedabad, Gujarat, India}{}{}
+\phone[mobile]{+91 91064 05036}
+\email{hello@jayminmaheta.in}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://linkedin.com/in/jaymin-maheta}{\nolinkurl{https://linkedin.com/in/jaymin-maheta}}\\\href{https://jayminmaheta.in}{\nolinkurl{https://jayminmaheta.in}}\end{tabular}}
 
 \begin{document}
 
@@ -97,7 +98,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Frontend engineer who started as a UI/UX designer. 7+ years turning Figma designs into fast, accessible Angular and React apps for healthcare, SaaS, ERP, IoT and cybersecurity products. Owns frontend architecture, component libraries and code reviews; writes Playwright end-to-end tests and uses AI tools (Claude, Cursor) for refactors and migrations.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -107,15 +108,11 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
-
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Angular}: Angular 16-21 (standalone, Signals, new control flow, OnPush), RxJS, NgRx, PrimeNG, Angular Material
+\item \textbf{Frontend}: TypeScript, JavaScript, React, PrimeReact, HTML5, CSS3, SCSS/SASS, Tailwind CSS v4, REST API integration, SignalR
+\item \textbf{UI Engineering}: design systems, SCSS 7-1 architecture, light/dark theming, responsive and cross-browser development, accessibility (WCAG, keyboard navigation, focus management)
+\item \textbf{Design}: Figma, wireframing, prototyping, design-to-dev handoff
+\item \textbf{Testing and Tools}: Playwright (E2E), Claude, Cursor, Git, Bitbucket, Agile
 
 \end{itemize}
 
@@ -127,32 +124,44 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Oct 2023 - Sep 2026}{Senior UI/UX Developer}{Augmented Systems LLP}{Ahmedabad, Gujarat, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Upgraded a live Angular enterprise SaaS 5 major versions (16 to 21) with standalone components, Signals, new control flow and OnPush, cutting change-detection cycles on data-heavy screens by 30\%.}
+    \item {Designed and built a reusable React document viewer (PDF, multi-page TIFF, images; 13 custom hooks, 10 sub-components, 12 keyboard shortcuts), adopted in 9 feature modules and 11 render sites; removed 2,000+ lines of duplicated preview code.}
+    \item {Turned Figma designs into 6 core SaaS modules end-to-end in Angular (Client Portal, User Management, Global Search, Template Library, Document Library, Reporting) on a shared PrimeNG component library with light/dark theming, a 7-1 SCSS architecture and zero ::ng-deep.}
+    \item {Set the UI standards and design system shared by design and development across 6 enterprise products.}
+    \item {Mentored 4 developers; new joiners shipped their first feature within 2 weeks.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Apr 2022 - Sep 2023}{Software Engineer}{Kemsys Technologies}{Ahmedabad, Gujarat, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item {Led Angular UI for IoT device-management dashboards monitoring 5,000+ devices, building 15+ screens (device management, reporting, dashboards) with reactive forms, validation and REST integrations, from Figma handoff to production.}
+    \item {Delivered responsive Angular UIs for desktop/tablet/mobile from Figma, fixing 50+ cross-browser defects pre-release to cut QA rework 30\%.}
+    \item {Cut initial render time on the heaviest dashboards by 40\% with OnPush, trackBy and lazy-loaded feature modules.}
+    \item {Built a reusable dashboard component set that cut new-screen build time by 30\%, and mentored 3 junior developers on Angular patterns.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Sep 2020 - Apr 2022}{UX / UI Designer}{9Brainz}{Junagadh, Gujarat, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item {Designed and coded production UIs for 8 client products (5 web, 3 mobile) in HTML, SCSS, Flexbox and Grid, from wireframe to production; the role where the move from design into frontend engineering happened.}
+    \item {Built a shared component and pattern library reused across client projects, cutting UI build time per project by 25\%.}
+    \item {Set design-to-dev handoff standards that reduced design-QA rework rounds from 3 to 1 per feature.}
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Mar 2019 - Aug 2020}{Junior UI Developer}{Zeronsec}{Junagadh, Gujarat, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Built SOC and threat-intelligence interfaces for enterprise cybersecurity products; owned frontend delivery of the Arenta project from design handoff to production, integrating live threat-data feeds with backend engineers.}
+    \item {Rolled out Sci-Fi Design System across 4 SOC products, unifying components to cut inconsistencies 40\% and speed delivery.}
 \end{itemize}}}
 
 \end{itemize}
@@ -165,14 +174,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2015-2018}{Bachelor of Computer Applications (BCA)}{Saurashtra University}{Junagadh, Gujarat, India}{}{\vspace{1pt}
+Shastri Swami Shree Dharmajivandasji Institute of Information Technology.
 }}
 
 \end{itemize}
@@ -184,17 +187,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
+\item {Gujarati (native), English (good), Hindi (good).}
 \end{itemize}
 
 % ============================================================
@@ -204,7 +197,9 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Honors and Awards}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{Spotlight Award x2}, Augmented Systems LLP (Apr and Dec 2024).}
+\item{\textbf{Tech Titans Recognition}, Augmented Systems LLP (2024).}
+\item{\textbf{Guest Speaker}, SSIP initiative (Sep 2025): ``From Idea to Interface: UI/UX Essentials for Student Startups''.}
 \end{itemize}
 
 % ============================================================

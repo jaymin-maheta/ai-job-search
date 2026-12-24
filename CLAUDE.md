@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Jaymin Maheta
 
 <!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Jaymin Maheta, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,21 +15,23 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Jaymin Maheta
+- **Location:** Ahmedabad, Gujarat, India (open to other Indian cities and remote; ready to relocate)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | Gujarati | Native |
+  | English | Good (self-described) |
+  | Hindi | Good (self-described) |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Available now (most recent role ended Sep 2026)
+- **LinkedIn headline:** Not provided
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -38,62 +39,73 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: citizen, no sponsorship needed
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Computer Applications (BCA)** (2015-2018) - Shastri Swami Shree Dharmajivandasji Institute of Information Technology, Saurashtra University, Junagadh
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Senior UI/UX Developer** (Oct 2023 - Sep 2026) - **Augmented Systems LLP** (Ahmedabad, Gujarat, India)
+  - Upgraded a live Angular enterprise SaaS 5 major versions (16 to 21) with standalone components, Signals, new control flow and OnPush, cutting change-detection cycles on data-heavy screens by 30%
+  - Designed and built a reusable React document viewer (PDF, multi-page TIFF, images; 13 custom hooks, 10 sub-components, 12 keyboard shortcuts), adopted in 9 feature modules and 11 render sites; removed 2,000+ lines of duplicated preview code
+  - Turned Figma designs into 6 core SaaS modules end-to-end in Angular (Client Portal, User Management, Global Search, Template Library, Document Library, Reporting) on a shared PrimeNG component library with light/dark theming, a 7-1 SCSS architecture and zero ::ng-deep
+  - Set the UI standards and design system shared by design and development across 6 enterprise products
+  - Mentored 4 developers; new joiners shipped their first feature within 2 weeks
+- **Software Engineer** (Apr 2022 - Sep 2023) - **Kemsys Technologies** (Ahmedabad, Gujarat, India)
+  - Led Angular UI for IoT device-management dashboards monitoring 5,000+ devices, building 15+ screens (device management, reporting, dashboards) with reactive forms, validation and REST integrations, from Figma handoff to production
+  - Delivered responsive Angular UIs for desktop/tablet/mobile from Figma, fixing 50+ cross-browser defects pre-release to cut QA rework 30%
+  - Cut initial render time on the heaviest dashboards by 40% with OnPush, trackBy and lazy-loaded feature modules
+  - Built a reusable dashboard component set that cut new-screen build time by 30%, and mentored 3 junior developers on Angular patterns
+- **UX / UI Designer** (Sep 2020 - Apr 2022) - **9Brainz** (Junagadh, Gujarat, India)
+  - Designed and coded production UIs for 8 client products (5 web, 3 mobile) in HTML, SCSS, Flexbox and Grid, from wireframe to production; the role where the move from design into frontend engineering happened
+  - Built a shared component and pattern library reused across client projects, cutting UI build time per project by 25%
+  - Set design-to-dev handoff standards that reduced design-QA rework rounds from 3 to 1 per feature
+- **Junior UI Developer** (Mar 2019 - Aug 2020) - **Zeronsec** (Junagadh, Gujarat, India)
+  - Built SOC and threat-intelligence interfaces for enterprise cybersecurity products; owned frontend delivery of the Arenta project from design handoff to production, integrating live threat-data feeds with backend engineers
+  - Rolled out Sci-Fi Design System across 4 SOC products, unifying components to cut inconsistencies 40% and speed delivery
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Angular 16-21 (standalone components, Signals, new control flow, OnPush), TypeScript, JavaScript, HTML5, CSS3, SCSS/SASS, RxJS, PrimeNG, design systems and component libraries, Figma-to-code
+- **Secondary:** React, NgRx, PrimeReact, Angular Material, Tailwind CSS v4, SignalR, REST API integration, Playwright (E2E), accessibility (WCAG, keyboard navigation, focus management), wireframing and prototyping
+- **Domain:** Healthcare, SaaS, ERP, IoT, cybersecurity, workforce scheduling
+- **Software:** Figma, Playwright, Claude, Cursor (refactors, migrations, test coverage), Git, Bitbucket
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None provided
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- **Spotlight Award x2** - Augmented Systems LLP (Apr and Dec 2024): for leading Angular frontend delivery, codebase modernization and reusable components on enterprise SaaS, healthcare and workforce platforms
+- **Tech Titans Recognition** - Augmented Systems LLP (2024): one of five recognized for designing the UI, building the prototype and moving into development to help the team ship
+- **Guest Speaker, SSIP initiative** (Sep 2025): "From Idea to Interface: UI/UX Essentials for Student Startups" at Shri Mahila Arts, Commerce, B.B.A., B.C.A. & Science College
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- No formal or self-assessment provided. Resume-based inferences are labeled in `02-behavioral-profile.md`.
+- **Strengths (inferred from resume):** design-to-production ownership, building for reuse, raising team standards through mentoring and UI guidelines
+- **Growth areas:** Not provided yet - ask the candidate, do not infer
+- **Thrives in:** Not provided yet - ask the candidate, do not infer
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Not provided yet - ask the candidate, do not infer
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Target roles: UI Engineer or Angular Developer
+- Preferred sectors and companies: not provided. Experience is in healthcare, SaaS, ERP, IoT, cybersecurity, workforce scheduling
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- None stated yet
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
